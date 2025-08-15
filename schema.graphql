@@ -1,0 +1,96 @@
+type ProfileRegistry_EarningsWithdrawn {
+  id: ID!
+  creator: String!
+  totalAmount: BigInt!
+  creatorAmount: BigInt!
+  platformFeeAmount: BigInt!
+  token: String!
+}
+
+type ProfileRegistry_OwnershipTransferred {
+  id: ID!
+  previousOwner: String!
+  newOwner: String!
+}
+
+type ProfileRegistry_PlatformFeeUpdated {
+  id: ID!
+  oldFee: BigInt!
+  newFee: BigInt!
+}
+
+type ProfileRegistry_ProfileCreated {
+  id: ID!
+  owner: String!
+  username: String!
+  ipfsHash: String!
+  timestamp: BigInt!
+}
+
+type ProfileRegistry_ProfileFeeConfigUpdated {
+  id: ID!
+  owner: String!
+  username: String!
+  useCustomFees: Boolean!
+  platformFeePercent: BigInt!
+}
+
+type ProfileRegistry_ProfileUpdated {
+  id: ID!
+  owner: String!
+  username: String!
+  newIpfsHash: String!
+  timestamp: BigInt!
+}
+
+type RelynkProcessor_ContentPurchased {
+  id: ID!
+  linkId: String!
+  buyer: String!
+  creator: String!
+  amount: BigInt!
+  token: String!
+  contentHash: String!
+  timestamp: BigInt!
+}
+
+type RelynkProcessor_DonationProcessed {
+  id: ID!
+  linkId: String!
+  donor: String!
+  creator: String!
+  amount: BigInt!
+  platformFee: BigInt!
+  token: String!
+  message: String!
+  timestamp: BigInt!
+}
+
+type RelynkProcessor_OwnershipTransferred {
+  id: ID!
+  previousOwner: String!
+  newOwner: String!
+}
+
+type RelynkProcessor_PaymentProcessed {
+  id: ID!
+  linkId: String!
+  payer: String!
+  creator: String!
+  linkType: BigInt!
+  amount: BigInt!
+  token: String!
+  timestamp: BigInt!
+}
+
+type RelynkProcessor_ProductPurchased {
+  id: ID!
+  linkId: String!
+  buyer: String!
+  creator: String!
+  amount: BigInt!
+  token: String!
+  productData: String!
+  timestamp: BigInt!
+}
+
